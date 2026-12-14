@@ -1,0 +1,11 @@
+[
+  { "code": "CS 201", "department": "Computer Science", "title": "Data Structures & Algorithms", "instructor": "Dr. Sarah Chen", "days": "Mon, Wed", "time": "10:00 AM", "credits": 4 },
+  { "code": "DES 110", "department": "Design", "title": "Design Fundamentals", "instructor": "Prof. James Wilson", "days": "Tue, Thu", "time": "1:00 PM", "credits": 3 },
+  { "code": "BUS 302", "department": "Business", "title": "Business Analytics", "instructor": "Dr. Priya Sharma", "days": "Mon, Fri", "time": "11:30 AM", "credits": 3 },
+  { "code": "MATH 202", "department": "Mathematics", "title": "Linear Algebra", "instructor": "Dr. Michael Torres", "days": "Tue, Thu", "time": "9:00 AM", "credits": 4 },
+  { "code": "PSY 101", "department": "Psychology", "title": "Introduction to Psychology", "instructor": "Prof. Emily Parker", "days": "Mon, Wed", "time": "2:00 PM", "credits": 3 },
+  { "code": "PHY 210", "department": "Physics", "title": "Classical Mechanics", "instructor": "Dr. David Kim", "days": "Wed, Fri", "time": "10:30 AM", "credits": 4 },
+  { "code": "CS 315", "department": "Computer Science", "title": "Operating Systems", "instructor": "Prof. Noah Williams", "days": "Tue, Fri", "time": "2:30 PM", "credits": 4 },
+  { "code": "BUS 214", "department": "Business", "title": "Principles of Marketing", "instructor": "Dr. Maya Gupta", "days": "Mon, Thu", "time": "3:30 PM", "credits": 3 },
+  { "code": "DES 220", "department": "Design", "title": "Interaction Design", "instructor": "Prof. Ana Rivera", "days": "Wed, Fri", "time": "1:30 PM", "credits": 3 }
+]

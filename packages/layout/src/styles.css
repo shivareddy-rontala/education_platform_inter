@@ -1,0 +1,13 @@
+@source "./";
+
+@theme {
+  --container-page: 82.5rem;
+  --text-title: 1.625rem;
+  --text-title--line-height: 1.25;
+  --text-title--letter-spacing: -0.022em;
+}
+
+[data-slot="app-header"] {
+  background: color-mix(in oklch, var(--surface) 78%, transparent);
+  backdrop-filter: blur(12px) saturate(1.4);
+}

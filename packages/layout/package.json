@@ -1,0 +1,21 @@
+{
+  "name": "@workspace/layout",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "dependencies": {
+    "@workspace/ui": "*",
+    "lucide-react": "^0.577.0",
+    "react-router": "^7.9.0"
+  }
+}

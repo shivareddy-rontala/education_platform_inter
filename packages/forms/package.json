@@ -1,0 +1,21 @@
+{
+  "name": "@workspace/forms",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.0",
+    "@workspace/ui": "*",
+    "react-hook-form": "^7.65.0",
+    "zod": "^4.1.0"
+  }
+}

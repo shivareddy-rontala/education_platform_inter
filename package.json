@@ -1,0 +1,17 @@
+{
+  "name": "education-platform",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @workspace/college-os",
+    "dev:ui": "npm run dev --workspace @workspace/ui-playground",
+    "build": "npm run typecheck && npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "preview": "npm run preview --workspace @workspace/college-os"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3"
+  }
+}

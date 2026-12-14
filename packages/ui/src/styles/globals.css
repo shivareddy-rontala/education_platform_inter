@@ -1,0 +1,61 @@
+/* Each consuming app imports Tailwind, then this file. */
+@source "../";
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.4;
+}
+
+:root {
+  --background: #fff;
+  --surface: oklch(0.975 0.003 264);
+  --foreground: oklch(0.2 0.02 268);
+  --card: var(--background);
+  --card-foreground: var(--foreground);
+  --primary: oklch(0.33 0.085 262);
+  --primary-foreground: #fff;
+  --secondary: #f1f4f9;
+  --secondary-foreground: #48566d;
+  --muted: oklch(0.965 0.004 264);
+  --muted-foreground: oklch(0.51 0.02 264);
+  --accent: oklch(0.965 0.012 258);
+  --accent-foreground: var(--primary);
+  --destructive: #c52032;
+  --border: oklch(0.915 0.006 264);
+  --input: oklch(0.87 0.008 264);
+  --ring: var(--primary);
+}
+
+[data-slot="card"] {
+  --tw-shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 12px -4px rgb(15 23 42 / 0.06);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:enabled {
+    cursor: pointer;
+  }
+}
